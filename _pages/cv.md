@@ -29,7 +29,7 @@ Education
 * Genome sequence deposited as NCBI BioProject [PRJNA719469](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA719469)
 * CGPA 3.96/4.00
 
-**BS Biotechnology** (Sep 2014 – Jul 2018)<br>
+**BS Biotechnology** (Aug 2014 – Jul 2018)<br>
 **Abdul Wali Khan University Mardan, Pakistan**
 * Final-year project: Association of the *CCR6* gene with rheumatoid arthritis in a Pakistani population
 * CGPA 3.59/4.00
@@ -50,7 +50,7 @@ Research experience
 * Set up PCR, PAGE, SDS-PAGE and cloning in the laboratory
 * Supervised three BS and two MS students at the bench
 
-**Trainee Researcher** (Aug 2018 – Jul 2019)<br>
+**Trainee Researcher** (Sep 2018 – Aug 2019)<br>
 **Health Biotech Lab, Abdul Wali Khan University Mardan, Pakistan**
 * Characterised rheumatoid arthritis-associated SNPs in silico
 * Contributed to association studies of *AFF3* and microRNA gene variants with rheumatoid arthritis
