@@ -307,6 +307,13 @@
     white-space: nowrap;
   }
 
+  /* affiliation lines wrap instead of being cut off; wrapped text aligns after the icon */
+  li.author__desktop {
+    white-space: normal;
+    padding-left: 1.75em;
+    text-indent: -1.75em;
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
