@@ -31,10 +31,10 @@ Education
 
 Research experience
 ======
-* **PhD researcher**, University of Leicester, 2023–2026
-  * Screened *Drosophila* orthologues of human nystagmus- and albinism-associated genes for sleep and circadian phenotypes
-  * Identified *hoe1*, *hoe2* and *lovit* as genes required for sleep and circadian rhythmicity
-  * Mapped neurons downstream of photoreceptors using cell-type-specific RNAi, rescue, activity reporters and connectome analysis
+* **Postdoctoral Researcher (CNRS)**, EXPLAIN team (PI: Dr Séverine Trannoy), Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology (CBI), CNRS and Université Toulouse III Paul Sabatier, France, from January 2027
+  * Project: neural circuits controlling aggressive behaviour in *Drosophila*
+  * Identifying the neurons and circuits that regulate aggression by connectome analysis (FlyWire, hemibrain) and behavioural genetics
+  * Developing automated analysis of aggressive behaviour from video
 * **Research assistant**, Biotechnology Lab, COMSATS University Islamabad, Abbottabad Campus, 2021–2022
   * NRPU-funded project (No. 8751) on nematicidal genes in *Pseudomonas koreensis* WZ005
   * Developed a DpnI-assisted methylome profiling (DAMP) method
