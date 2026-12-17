@@ -17,6 +17,8 @@ How to add a news item:
 2026
 ------
 
+**December 2026:** My PhD thesis is now available from the University of Leicester repository: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm* ([doi:10.25392/leicester.data.35239387.v1](https://doi.org/10.25392/leicester.data.35239387.v1)).
+
 **October 2026:** Accepted a CNRS postdoctoral position in the EXPLAIN team of Dr Séverine Trannoy at the Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology, Toulouse. I start in January 2027 and will work on the neural circuits that control aggressive behaviour in *Drosophila*.
 
 **October 2026:** Awarded my PhD in Genetics by the University of Leicester. Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*.

@@ -17,6 +17,7 @@ Sleep disturbance is reported in children with oculocutaneous albinism and other
 The screen identified the *OCA2* orthologues *hoe1* and *hoe2* and the *SLC45A2* orthologue *lovit*. Null mutants of these genes showed reduced sleep, reduced circadian rhythmicity and altered photoreceptor neurotransmission in electroretinogram recordings, without a pigmentation defect. These results indicate a neuronal function of these genes that is separate from melanin synthesis.
 
 * Akhtar M *et al.* (2026). bioRxiv. [doi:10.64898/2026.05.27.728351](https://doi.org/10.64898/2026.05.27.728351)
+* Akhtar M (2026). *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*. PhD thesis, University of Leicester. [doi:10.25392/leicester.data.35239387.v1](https://doi.org/10.25392/leicester.data.35239387.v1)
 
 I also contributed to a study from the Chen Lab on the role of phototransduction in daytime sleep.
 
