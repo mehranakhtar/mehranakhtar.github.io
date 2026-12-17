@@ -18,6 +18,12 @@
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.employer or author.education %}
+    <ul class="author__affiliation-mobile">
+      {% if author.employer %}<li><i class="fas fa-fw fa-building-columns" aria-hidden="true"></i> {{ author.employer }}</li>{% endif %}
+      {% if author.education %}<li><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> {{ author.education }}</li>{% endif %}
+    </ul>
+    {% endif %}
   </div>
 
   <div class="author__urls-wrapper">

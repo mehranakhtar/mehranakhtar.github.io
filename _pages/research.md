@@ -41,4 +41,5 @@ Methods
 * **Behaviour:** sleep and circadian analysis with the *Drosophila* Activity Monitor system
 * **Physiology and imaging:** electroretinography, CaLexA activity reporting, immunohistochemistry, HCR RNA-FISH, confocal microscopy
 * **Molecular biology:** PCR, qRT-PCR, cloning, ELISA, SDS-PAGE
-* **Computation:** R, MATLAB, Python, GraphPad Prism, ImageJ; FlyWire, neuPrint, FlyBase, DIOPT
+* **Connectomics:** R and Python analysis of the FlyWire (FAFB) and hemibrain connectomes, with neuPrint and Virtual Fly Brain: circuit tracing, synaptic partner analysis and pathway ranking
+* **Computation:** R, MATLAB, Python, GraphPad Prism, ImageJ; FlyBase, DIOPT

@@ -19,7 +19,7 @@ Education
 **PhD Genetics** (Jan 2023 – Oct 2026)<br>
 **University of Leicester, United Kingdom**
 * Division of Genetics and Genome Biology, Chen Lab
-* Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*
+* Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm* ([doi:10.25392/leicester.data.35239387.v1](https://doi.org/10.25392/leicester.data.35239387.v1))
 * Supervisors: Dr Ko-Fan Chen, Dr Mervyn Thomas, Professor Flaviano Giorgini
 * Funded by a Future 100 studentship, College of Life Sciences
 
@@ -69,7 +69,7 @@ Ten publications: nine peer-reviewed articles (five as first or joint first auth
 
 Presentations
 ======
-* 2026, June: Seminar, Centre for Integrative Biology, Université de Toulouse, France
+* 2026, June: Seminar (online), Centre for Integrative Biology, Université Toulouse III Paul Sabatier, France
 * 2026, March: South-West Fly Meeting, University of Bristol, UK (oral)
 * 2025, October: Neurobiology of *Drosophila*, Cold Spring Harbor Laboratory, USA (poster)
 * 2025, August: European Biological Rhythms Society Meeting, University of Lübeck, Germany (oral)
@@ -77,7 +77,6 @@ Presentations
 * 2024, September: NeuroFly 2024, University of Birmingham, UK (poster)
 * 2023, October: Autumn Clock Club, MRC Laboratory of Molecular Biology, Cambridge, UK (poster)
 * 2023, September: Midlands 3Rs Symposium, University of Birmingham, UK (poster)
-* 2018, March: 1st International Conference on Strategies for Therapeutics, Control and Prevention of Dengue and other Infectious Diseases in Pakistan, University of Swabi, Pakistan (poster)
 
 Awards and funding
 ======
@@ -101,7 +100,8 @@ Skills
 * **Physiology and imaging:** electroretinography, CaLexA activity reporting, immunohistochemistry, HCR RNA-FISH, confocal and fluorescence microscopy
 * **Molecular biology:** DNA and RNA isolation, PCR, qRT-PCR, cloning, PAGE, SDS-PAGE, ELISA
 * **Computation:** R, MATLAB, Python, GraphPad Prism, ImageJ
-* **Connectomics and databases:** FlyWire, neuPrint (hemibrain), FlyBase, DIOPT
+* **Connectomics:** R and Python analysis of the FlyWire (FAFB) and hemibrain connectomes, with neuPrint and Virtual Fly Brain: circuit tracing, synaptic partner analysis and pathway ranking
+* **Databases:** FlyBase, DIOPT
 * **Bioinformatics:** variant analysis, protein structure analysis, comparative genomics, DpnI-assisted methylome profiling
 
 Scientific editing

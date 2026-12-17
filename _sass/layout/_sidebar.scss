@@ -310,8 +310,11 @@
   /* affiliation lines wrap instead of being cut off; wrapped text aligns after the icon */
   li.author__desktop {
     white-space: normal;
-    display: flex;
-    align-items: baseline;
+
+    @media screen and (min-width: 1024px) {
+      display: flex;
+      align-items: baseline;
+    }
 
     i {
       flex-shrink: 0;
@@ -331,5 +334,29 @@
     &:hover {
       text-decoration: underline;
     }
+  }
+}
+
+/* position and degree shown under the bio on phones and tablets, where the
+   sidebar list is collapsed behind the Follow button */
+.author__affiliation-mobile {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  font-size: $type-size-6;
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4em;
+    margin: 0 0 2px;
+  }
+
+  i {
+    flex-shrink: 0;
+  }
+
+  @media screen and (min-width: 1024px) {
+    display: none;
   }
 }
