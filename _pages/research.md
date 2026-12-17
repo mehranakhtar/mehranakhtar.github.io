@@ -4,7 +4,11 @@ title: "Research"
 author_profile: true
 ---
 
-My research asks how sensory information, visual information in particular, is processed by neural circuits and converted into behaviour. In my PhD I addressed this question for one behavioural output, sleep: which visual neurotransmission is required for sleep, and which neurons carry the visual signal to sleep and clock circuits. My current connectome work addresses a second output, by tracing visual projection neurons to the descending neurons that control movement. I use *Drosophila melanogaster* because its genetic tools allow manipulation of single cell types, and its connectome allows the anatomical pathways to be mapped at synaptic resolution.
+My research asks how sensory information, visual information in particular, is processed by neural circuits and converted into behaviour. In my PhD I addressed this question for one behavioural output, sleep: which visual neurotransmission is required for sleep, and which neurons carry the visual signal to sleep and clock circuits. In my current postdoctoral work I address a social behaviour, aggression. My connectome work on visual projection neurons addresses a further output, movement, by tracing these neurons to the descending neurons that control it. I use *Drosophila melanogaster* because its genetic tools allow manipulation of single cell types, and its connectome allows the anatomical pathways to be mapped at synaptic resolution.
+
+Neural circuits of aggressive behaviour
+------
+I currently work as a CNRS postdoctoral researcher in the EXPLAIN team of Dr Séverine Trannoy at the Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology, Toulouse, France. The project asks which neurons and circuits regulate aggressive behaviour in *Drosophila*. I identify candidate circuit elements by connectome analysis (FlyWire, hemibrain), test them by behavioural genetics, and develop automated analysis of aggressive behaviour from video.
 
 Visual neurotransmission and sleep
 ------
