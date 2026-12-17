@@ -16,35 +16,48 @@ redirect_from:
 
 Education
 ======
-* **PhD Genetics**, University of Leicester, United Kingdom, 2023–2026 (awarded October 2026)
-  * Division of Genetics and Genome Biology, Chen Lab
-  * Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*
-  * Supervisors: Dr Ko-Fan Chen, Dr Mervyn Thomas, Professor Flaviano Giorgini
-  * Funded by a Future 100 studentship, College of Life Sciences
-* **MS Biotechnology**, COMSATS University Islamabad, Abbottabad Campus, Pakistan, 2019–2021
-  * Thesis: Identification of putative nematicidal genes in *Pseudomonas koreensis* WZ005 using comparative genomics
-  * Genome sequence deposited as NCBI BioProject [PRJNA719469](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA719469)
-  * CGPA 3.96/4.00
-* **BS Biotechnology**, Abdul Wali Khan University Mardan, Pakistan, 2014–2018
-  * Final-year project: Association of the *CCR6* gene with rheumatoid arthritis in a Pakistani population
-  * CGPA 3.59/4.00
+**PhD Genetics** (Jan 2023 – Oct 2026)<br>
+**University of Leicester, United Kingdom**
+* Division of Genetics and Genome Biology, Chen Lab
+* Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*
+* Supervisors: Dr Ko-Fan Chen, Dr Mervyn Thomas, Professor Flaviano Giorgini
+* Funded by a Future 100 studentship, College of Life Sciences
+
+**MS Biotechnology** (Sep 2019 – Jul 2021)<br>
+**COMSATS University Islamabad, Abbottabad Campus, Pakistan**
+* Thesis: Identification of putative nematicidal genes in *Pseudomonas koreensis* WZ005 using comparative genomics
+* Genome sequence deposited as NCBI BioProject [PRJNA719469](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA719469)
+* CGPA 3.96/4.00
+
+**BS Biotechnology** (Sep 2014 – Jul 2018)<br>
+**Abdul Wali Khan University Mardan, Pakistan**
+* Final-year project: Association of the *CCR6* gene with rheumatoid arthritis in a Pakistani population
+* CGPA 3.59/4.00
 
 Research experience
 ======
-* **Postdoctoral Researcher (CNRS)**, EXPLAIN team (PI: Dr Séverine Trannoy), Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology (CBI), CNRS and Université Toulouse III Paul Sabatier, France, from January 2027
-  * Project: neural circuits controlling aggressive behaviour in *Drosophila*
-  * Identifying the neurons and circuits that regulate aggression by connectome analysis (FlyWire, hemibrain) and behavioural genetics
-  * Developing automated analysis of aggressive behaviour from video
-* **Research assistant**, Biotechnology Lab, COMSATS University Islamabad, Abbottabad Campus, 2021–2022
-  * NRPU-funded project (No. 8751) on nematicidal genes in *Pseudomonas koreensis* WZ005
-  * Developed a DpnI-assisted methylome profiling (DAMP) method
-  * Set up PCR, PAGE, SDS-PAGE and cloning in the laboratory
-  * Supervised three BS and two MS students at the bench
-* **Trainee researcher**, Health Biotech Lab, Abdul Wali Khan University Mardan, 2018–2019
-  * Characterised rheumatoid arthritis-associated SNPs in silico
-  * Contributed to association studies of *AFF3* and microRNA gene variants with rheumatoid arthritis
-* **Undergraduate intern**, Microbiology Lab, Mardan Medical Complex, 2017
-  * ELISA and real-time qPCR for detection of HBV and HCV; microscopy of blood and sputum slides
+**Postdoctoral Researcher (CNRS)** (Jan 2027 – Present)<br>
+**Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology (CBI), CNRS and Université Toulouse III Paul Sabatier, France**
+* EXPLAIN team, PI: Dr Séverine Trannoy
+* Project: neural circuits controlling aggressive behaviour in *Drosophila*
+* Identifying the neurons and circuits that regulate aggression by connectome analysis (FlyWire, hemibrain) and behavioural genetics
+* Developing automated analysis of aggressive behaviour from video
+
+**Research Assistant** (Jul 2021 – Jun 2022)<br>
+**Biotechnology Lab, COMSATS University Islamabad, Abbottabad Campus, Pakistan**
+* NRPU-funded project (No. 8751) on nematicidal genes in *Pseudomonas koreensis* WZ005
+* Developed a DpnI-assisted methylome profiling (DAMP) method
+* Set up PCR, PAGE, SDS-PAGE and cloning in the laboratory
+* Supervised three BS and two MS students at the bench
+
+**Trainee Researcher** (Aug 2018 – Jul 2019)<br>
+**Health Biotech Lab, Abdul Wali Khan University Mardan, Pakistan**
+* Characterised rheumatoid arthritis-associated SNPs in silico
+* Contributed to association studies of *AFF3* and microRNA gene variants with rheumatoid arthritis
+
+**Undergraduate Intern** (Jun 2017 – Aug 2017)<br>
+**Microbiology Lab, Mardan Medical Complex, Pakistan**
+* ELISA and real-time qPCR for detection of HBV and HCV; microscopy of blood and sputum slides
 
 Publications
 ======
