@@ -61,7 +61,7 @@ Research experience
 
 Publications
 ======
-Nine publications: eight peer-reviewed articles (five as first or joint first author) and one preprint. Full details are on the [Publications]({{ base_path }}/publications/) page.
+Ten publications: nine peer-reviewed articles (five as first or joint first author) and one preprint. Full details are on the [Publications]({{ base_path }}/publications/) page.
 
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}

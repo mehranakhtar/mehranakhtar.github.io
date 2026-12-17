@@ -21,6 +21,8 @@ How to add a news item:
 
 **October 2026:** Awarded my PhD in Genetics by the University of Leicester. Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*.
 
+**July 2026:** Our paper on the nematicidal activity of *Bacillus cereus* strain NA12 against the root-knot nematode *Meloidogyne incognita* was published in *Kuwait Journal of Science* ([doi:10.1016/j.kjs.2026.100649](https://doi.org/10.1016/j.kjs.2026.100649)).
+
 **June 2026:** Gave an online seminar for the Centre for Integrative Biology (CBI), Université Toulouse III Paul Sabatier, France.
 
 **June 2026:** Posted our preprint on bioRxiv: *Drosophila orthologues of oculocutaneous albinism-associated genes regulate sleep and circadian rhythm via visual neurotransmission* ([doi:10.64898/2026.05.27.728351](https://doi.org/10.64898/2026.05.27.728351)).
