@@ -17,53 +17,55 @@ How to add a news item:
 From LinkedIn
 ------
 
-<div class="linkedin-posts">
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7523324932806701056?collapsed=1" height="261" frameborder="0" allowfullscreen="" title="LinkedIn post: CNRS postdoc in Toulouse" loading="lazy"></iframe>
+<div class="li-carousel">
+  <button class="li-nav li-prev" type="button" aria-label="Previous posts">&#8249;</button>
+  <div class="li-track">
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7523324932806701056?collapsed=1" height="261" frameborder="0" allowfullscreen="" title="LinkedIn post: CNRS postdoc in Toulouse" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7516794354766786560?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: PhD awarded" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7494099088188260353?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: PhD viva passed" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7467630126894202882?collapsed=1" height="490" frameborder="0" allowfullscreen="" title="LinkedIn post: OCA preprint on bioRxiv" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7443998204607512576?collapsed=1" height="906" frameborder="0" allowfullscreen="" title="LinkedIn post: University of Leicester news highlight" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7443389495137316865?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: South-West Fly Meeting, Bristol" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7382831450837975041?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: Neurobiology of Drosophila, CSHL" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7366244692469895170?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: EBRS Meeting, Lübeck" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7309131257446105088?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: Spring Clock Club, Warwick" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7245774554260729856?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: NeuroFly 2024, Birmingham" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7238215418950156288?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: Chronobiology Summer School, Nagoya" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7133832228702183424?collapsed=1" height="838" frameborder="0" allowfullscreen="" title="LinkedIn post: EMBL-EBI training, Cambridge" loading="lazy"></iframe>
+    </div>
+    <div class="linkedin-post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7116153762510970881?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: Autumn Clock Club, MRC LMB Cambridge" loading="lazy"></iframe>
+    </div>
   </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7516794354766786560?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: PhD awarded" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7494099088188260353?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: PhD viva passed" loading="lazy"></iframe>
-  </div>
+  <button class="li-nav li-next" type="button" aria-label="Next posts">&#8250;</button>
 </div>
 
-<details class="linkedin-more">
-<summary>Show 10 earlier LinkedIn posts</summary>
-<div class="linkedin-posts">
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7467630126894202882?collapsed=1" height="490" frameborder="0" allowfullscreen="" title="LinkedIn post: OCA preprint on bioRxiv" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7443998204607512576?collapsed=1" height="906" frameborder="0" allowfullscreen="" title="LinkedIn post: University of Leicester news highlight" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7443389495137316865?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: South-West Fly Meeting, Bristol" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7382831450837975041?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: Neurobiology of Drosophila, CSHL" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7366244692469895170?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: EBRS Meeting, Lübeck" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7309131257446105088?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: Spring Clock Club, Warwick" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7245774554260729856?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: NeuroFly 2024, Birmingham" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7238215418950156288?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: Chronobiology Summer School, Nagoya" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7133832228702183424?collapsed=1" height="838" frameborder="0" allowfullscreen="" title="LinkedIn post: EMBL-EBI training, Cambridge" loading="lazy"></iframe>
-  </div>
-  <div class="linkedin-post">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7116153762510970881?collapsed=1" height="625" frameborder="0" allowfullscreen="" title="LinkedIn post: Autumn Clock Club, MRC LMB Cambridge" loading="lazy"></iframe>
-  </div>
-</div>
-</details>
+<p class="li-all"><a href="https://www.linkedin.com/in/mehranakhtar94/recent-activity/all/">See all posts on LinkedIn &rarr;</a></p>
+
+<script src="{{ base_path }}/assets/js/linkedin-carousel.js" defer></script>
 
 All news
 ------
