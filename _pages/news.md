@@ -14,6 +14,18 @@ How to add a news item:
 
 {% include base_path %}
 
+From LinkedIn
+------
+
+<div class="linkedin-posts">
+  <div class="linkedin-post">
+    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7516794354766786560?collapsed=1" height="667" frameborder="0" allowfullscreen="" title="LinkedIn post: PhD awarded, October 2026" loading="lazy"></iframe>
+  </div>
+</div>
+
+All news
+------
+
 2026
 ------
 
@@ -21,7 +33,7 @@ How to add a news item:
 
 **October 2026:** Accepted a CNRS postdoctoral position in the [EXPLAIN team](https://cbi-toulouse.fr/en/equipe/explain-en/) of [Dr Séverine Trannoy](https://www.severinetrannoylab.com/) at the Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology, Toulouse. I start in January 2027 and will work on the neural circuits that control aggressive behaviour in *Drosophila*.
 
-**October 2026:** Awarded my PhD in Genetics by the University of Leicester. Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*.
+**October 2026:** Awarded my PhD in Genetics by the University of Leicester. Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*. ([LinkedIn post](https://www.linkedin.com/feed/update/urn:li:share:7516794354766786560/))
 
 **July 2026:** Our paper on the nematicidal activity of *Bacillus cereus* strain NA12 against the root-knot nematode *Meloidogyne incognita* was published in *Kuwait Journal of Science* ([doi:10.1016/j.kjs.2026.100649](https://doi.org/10.1016/j.kjs.2026.100649)).
 

@@ -399,3 +399,24 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+
+/* LinkedIn posts embedded on the News page */
+.linkedin-posts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  margin: 1em 0 2em;
+}
+
+.linkedin-post {
+  width: 100%;
+  max-width: 504px;
+
+  iframe {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--global-border-color);
+    border-radius: 8px;
+  }
+}
