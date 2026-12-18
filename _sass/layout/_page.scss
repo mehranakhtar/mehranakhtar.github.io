@@ -410,6 +410,7 @@
 .li-track {
   display: flex;
   gap: 16px;
+  align-items: flex-start;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
@@ -420,7 +421,7 @@
 .li-track .linkedin-post {
   flex: 0 0 auto;
   width: min(85vw, 380px);
-  height: 560px;
+  max-height: 560px;
   overflow: hidden;
   scroll-snap-align: start;
   border: 1px solid var(--global-border-color);
