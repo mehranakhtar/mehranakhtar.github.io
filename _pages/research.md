@@ -8,7 +8,7 @@ My research asks how sensory information, visual information in particular, is p
 
 Neural circuits of aggressive behaviour
 ------
-I currently work as a CNRS postdoctoral researcher in the EXPLAIN team of Dr Séverine Trannoy at the Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology, Toulouse, France. The project asks which neurons and circuits regulate aggressive behaviour in *Drosophila*. I identify candidate circuit elements by connectome analysis (FlyWire, hemibrain), test them by behavioural genetics, and develop automated analysis of aggressive behaviour from video.
+I currently work as a CNRS postdoctoral researcher in the [EXPLAIN team](https://cbi-toulouse.fr/en/equipe/explain-en/) of [Dr Séverine Trannoy](https://www.severinetrannoylab.com/) at the Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology, Toulouse, France. The project asks which neurons and circuits regulate aggressive behaviour in *Drosophila*. I identify candidate circuit elements by connectome analysis (FlyWire, hemibrain), test them by behavioural genetics, and develop automated analysis of aggressive behaviour from video.
 
 Visual neurotransmission and sleep
 ------
@@ -19,7 +19,7 @@ The screen identified the *OCA2* orthologues *hoe1* and *hoe2* and the *SLC45A2*
 * Akhtar M *et al.* (2026). bioRxiv. [doi:10.64898/2026.05.27.728351](https://doi.org/10.64898/2026.05.27.728351)
 * Akhtar M (2026). *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm*. PhD thesis, University of Leicester. [doi:10.25392/leicester.data.35239387.v1](https://doi.org/10.25392/leicester.data.35239387.v1)
 
-I also contributed to a study from the Chen Lab on the role of phototransduction in daytime sleep.
+I also contributed to a study from the [Chen Lab](https://www.kofanchenlab.net/) on the role of phototransduction in daytime sleep.
 
 * Hung YC, Akhtar M *et al.* (2026). *Neurobiology of Sleep and Circadian Rhythms*. [doi:10.1016/j.nbscr.2026.100146](https://doi.org/10.1016/j.nbscr.2026.100146)
 

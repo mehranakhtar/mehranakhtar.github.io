@@ -18,7 +18,7 @@ Education
 ======
 **PhD Genetics** (Jan 2023 – Oct 2026)<br>
 **University of Leicester, United Kingdom**
-* Division of Genetics and Genome Biology, Chen Lab
+* Division of Genetics and Genome Biology, [Chen Lab](https://www.kofanchenlab.net/)
 * Thesis: *Lovit protein in photoreceptors regulates histamine-mediated* Drosophila *sleep and circadian rhythm* ([doi:10.25392/leicester.data.35239387.v1](https://doi.org/10.25392/leicester.data.35239387.v1))
 * Supervisors: Dr Ko-Fan Chen, Dr Mervyn Thomas, Professor Flaviano Giorgini
 * Funded by a Future 100 studentship, College of Life Sciences
@@ -38,7 +38,7 @@ Research experience
 ======
 **Postdoctoral Researcher (CNRS)** (Jan 2027 – Present)<br>
 **Research Centre on Animal Cognition (CRCA), Centre for Integrative Biology (CBI), CNRS and Université Toulouse III Paul Sabatier, France**
-* EXPLAIN team, PI: Dr Séverine Trannoy
+* [EXPLAIN team](https://cbi-toulouse.fr/en/equipe/explain-en/), PI: [Dr Séverine Trannoy](https://www.severinetrannoylab.com/)
 * Project: neural circuits controlling aggressive behaviour in *Drosophila*
 * Identifying the neurons and circuits that regulate aggression by connectome analysis (FlyWire, hemibrain) and behavioural genetics
 * Developing automated analysis of aggressive behaviour from video
