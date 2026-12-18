@@ -416,7 +416,6 @@
   iframe {
     display: block;
     width: 100%;
-    border: 1px solid var(--global-border-color);
-    border-radius: 8px;
+    border: 0;
   }
 }
