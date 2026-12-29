@@ -9,7 +9,7 @@ author_profile: true
   <a class="ed-button" href="mailto:mehranakhtar94@yahoo.com?subject=Editing%20enquiry">Send an editing enquiry</a>
 </div>
 
-<h2 class="ed-h">Editing record, 2019–2026</h2>
+<h2 class="ed-h">Editing record, 2019–present</h2>
 
 <div class="ed-stats">
   <div class="ed-stat"><span class="ed-num">500+</span><span class="ed-label">manuscripts edited</span></div>
